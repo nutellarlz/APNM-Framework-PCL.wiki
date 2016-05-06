@@ -6,10 +6,14 @@ APNM is simple and easy to use while offering customization and extendable abili
 ## What platforms can APNM be used on?
 At the moment, just **Windows** with **.NET**. Although development for **Android APNM** is in the making.
 ### The list of supported platforms:
-* Windows **with .NET**
+* Windows **with .NET** [APNM.NET]{https://github.com/JTechMe/APNM-Framework-dotNET}
+* Windows **Universal 10** [APNM-PCL]{https://github.com/JTechMe/APNM-Framework-PCL}
+* Windows **Phone 8.1** [APNM-PCL]{https://github.com/JTechMe/APNM-Framework-PCL}
+* Xamarin.Android [APNM-PCL]{https://github.com/JTechMe/APNM-Framework-PCL}
+* Xamarin.iOS [APNM-PCL]{https://github.com/JTechMe/APNM-Framework-PCL}
 
 ### The list of planned platforms
-* Android
+* Android **Java**
 * Windows **without .NET**
 
 ### The list of unplanned but possible plateforms:
